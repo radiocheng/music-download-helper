@@ -1,0 +1,371 @@
+/* 酷狗下载助手 —— 与 EchoMusic 主题变量保持一致，深浅色自动适配 */
+
+.dl-page {
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 22px 24px 56px;
+  color: var(--color-text-main);
+}
+
+.dl-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.dl-title {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.dl-subtitle {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+.dl-folder {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border: 1px solid var(--border-subtle, rgba(128, 128, 128, 0.18));
+  border-radius: 12px;
+  background: var(--bg-info-card, rgba(128, 128, 128, 0.06));
+}
+
+.dl-folder-text {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
+
+.dl-folder-label {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.dl-folder-path {
+  font-size: 13px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dl-folder-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.dl-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.dl-toolbar-left,
+.dl-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dl-toolbar-label {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+.dl-select,
+.dl-input {
+  box-sizing: border-box;
+  min-width: 120px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle, rgba(128, 128, 128, 0.22));
+  background: var(--control-muted-bg, rgba(128, 128, 128, 0.08));
+  color: var(--color-text-main);
+  font-size: 12.5px;
+  outline: none;
+  transition: border-color 140ms ease;
+}
+
+.dl-input {
+  width: 100%;
+}
+
+.dl-select:focus,
+.dl-input:focus {
+  border-color: var(--color-primary, #7c5cff);
+}
+
+/*
+ * 原生下拉弹层由浏览器/系统绘制，默认是浅色底。
+ * 如果只继承 .dl-select 的浅色文字，就会「白字白底」看不见选项，
+ * 所以这里把 option 的文字和底色都显式写死。
+ */
+.dl-select option,
+.dl-select optgroup {
+  background-color: #ffffff;
+  color: #1f1f1f;
+}
+
+.dl-btn {
+  box-sizing: border-box;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle, rgba(128, 128, 128, 0.22));
+  background: transparent;
+  color: var(--color-text-main);
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background 140ms ease,
+    border-color 140ms ease,
+    opacity 140ms ease;
+}
+
+.dl-btn:hover {
+  background: var(--control-muted-bg, rgba(128, 128, 128, 0.1));
+}
+
+.dl-btn--primary {
+  border-color: transparent;
+  background: var(--color-primary, #7c5cff);
+  color: #fff;
+}
+
+.dl-btn--primary:hover {
+  background: var(--color-primary, #7c5cff);
+  opacity: 0.88;
+}
+
+.dl-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.dl-section {
+  margin-bottom: 24px;
+}
+
+.dl-section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.dl-section-head h3 {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--color-text-main);
+}
+
+.dl-section-count {
+  font-size: 11.5px;
+  color: var(--color-text-secondary);
+}
+
+.dl-list {
+  display: grid;
+  gap: 8px;
+}
+
+.dl-empty {
+  padding: 22px 16px;
+  border: 1px dashed var(--border-subtle, rgba(128, 128, 128, 0.2));
+  border-radius: 12px;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+.dl-task,
+.dl-history-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--border-subtle, rgba(128, 128, 128, 0.16));
+  border-radius: 12px;
+  background: var(--bg-info-card, rgba(128, 128, 128, 0.05));
+}
+
+.dl-task-main,
+.dl-history-main {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.dl-task-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.dl-task-name {
+  font-size: 13.5px;
+  font-weight: 650;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dl-chip {
+  flex-shrink: 0;
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle, rgba(128, 128, 128, 0.24));
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary);
+}
+
+.dl-task-sub {
+  font-size: 11.5px;
+  color: var(--color-text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dl-task-note {
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  word-break: break-all;
+}
+
+.dl-task-note.is-error {
+  color: var(--color-danger, #ef5350);
+}
+
+.dl-progress {
+  display: grid;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.dl-progress-track {
+  position: relative;
+  height: 4px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--control-muted-bg, rgba(128, 128, 128, 0.16));
+}
+
+.dl-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--color-primary, #7c5cff);
+  transition: width 240ms ease;
+}
+
+.dl-progress-track.is-indeterminate .dl-progress-fill {
+  width: 34%;
+  animation: dl-indeterminate 1.35s ease-in-out infinite;
+}
+
+@keyframes dl-indeterminate {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(320%);
+  }
+}
+
+.dl-progress-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.dl-task-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: 240px;
+}
+
+/* 设置面板 */
+.dl-settings {
+  display: grid;
+  gap: 18px;
+  padding: 4px 2px 8px;
+}
+
+.dl-field {
+  display: grid;
+  gap: 7px;
+}
+
+.dl-field label {
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.dl-field--inline {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.dl-field--inline input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-primary, #7c5cff);
+}
+
+.dl-hint {
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+
+.dl-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 620px) {
+  .dl-task,
+  .dl-history-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dl-task-actions {
+    max-width: none;
+    justify-content: flex-start;
+  }
+}

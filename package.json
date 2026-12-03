@@ -1,0 +1,28 @@
+{
+  "name": "kugou-download-helper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EchoMusic 插件：复用宿主酷狗音源解析与登录态，把当前播放的歌曲按「歌手 - 歌名」命名下载到本地。",
+  "author": "radiocheng",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "echomusic",
+    "echomusic-plugin",
+    "kugou",
+    "download"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "pretest": "node scripts/prepare-tests.mjs",
+    "test": "node tests/plugin.test.mjs && node tests/activate.test.mjs && node tests/retry.test.mjs",
+    "build": "node scripts/build-plugin.mjs",
+    "license": "node scripts/apply-license.mjs",
+    "verify-tag": "node scripts/verify-tag.mjs"
+  },
+  "devDependencies": {
+    "@vue/server-renderer": "^3.5.47",
+    "vue": "^3.5.47"
+  }
+}

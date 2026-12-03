@@ -1,0 +1,56 @@
+# 音乐下载助手
+
+[![Release](https://img.shields.io/github/v/release/radiocheng/music-download-helper?label=release)](https://github.com/radiocheng/music-download-helper/releases)
+
+<!-- LICENSE:BADGE -->
+[![License: NonCommercial](https://img.shields.io/badge/License-NonCommercial-red.svg)](LICENSE)
+<!-- /LICENSE:BADGE -->
+
+把正在播放（或右键选中）的歌曲，按 **「歌手 - 歌名.格式」** 保存到本地。
+
+## 功能
+
+- 三个入口：歌曲右键菜单、播放栏按钮、下载中心
+- 自动命名 `歌手 - 歌名.flac`，不再是哈希文件名
+- 音质自动降级：无损 FLAC → 320k → 128k，扩展名以实际音源为准
+- 主进程下载：断点续传、暂停 / 继续 / 取消、失败重试
+- 最近 100 条下载记录，可重新下载
+
+## 安装
+
+要求 **EchoMusic ≥ 2.3.2**。
+
+1. 到 [Releases](https://github.com/radiocheng/music-download-helper/releases) 下载 `kugou-download-helper-1.0.0.zip`；
+2. EchoMusic → 设置 → 插件 → 「从本地安装」，选择该 zip；
+3. 启用插件，首次下载时选择音乐目录。
+
+## 使用
+
+| 入口 | 位置 |
+| --- | --- |
+| 下载到本地 | 歌曲右键菜单 |
+| 下载当前歌曲 | 播放栏「更多」 |
+| 下载中心 | 侧边栏 → 插件 → 下载中心 |
+
+下载中心可切换优先音质、暂停/继续/取消、失败重试、复制直链。
+
+## 常见问题
+
+**提示版权受限 / 需要登录**
+该曲没有可下载音源，或酷狗账号无权限 / 登录态失效。
+
+**选了无损却下载到 mp3**
+该曲或账号没有 FLAC 权限，按降级链拿到 320k，属正常行为。
+
+**下载中断**
+多为链接过期或网络波动，点「重试」会重新解析后下载。
+
+## 许可证
+
+<!-- LICENSE:NOTE -->
+本插件仅供学习交流，**严禁任何形式的商业使用**。完整条款见 [LICENSE](LICENSE)（PolyForm Noncommercial License 1.0.0）；二次分发须保留许可证与署名。
+<!-- /LICENSE:NOTE -->
+
+## 免责声明
+
+本插件只把**你能在 EchoMusic 中正常播放**的歌曲保存到本地，不破解任何权限。音乐版权归各权利人所有，请勿传播或用于商业用途，使用后果由使用者自行承担。

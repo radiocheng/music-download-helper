@@ -1,0 +1,23 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+*.zip
+
+# 测试生成物（由 scripts/prepare-tests.mjs 复制）
+tests/plugin.mjs
+
+# 许可证落地前的临时文件
+LICENSE.tmp
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
