@@ -1,0 +1,20 @@
+{
+  "name": "radiocheng 的 EchoMusic 插件源",
+  "homepage": "https://github.com/radiocheng/music-download-helper",
+  "plugins": [
+    {
+      "id": "kugou-download-helper",
+      "name": "酷狗下载助手",
+      "description": "复用 EchoMusic 的酷狗音源解析与登录态，把当前播放或右键选中的歌曲按「歌手 - 歌名」命名下载到本地，支持音质降级、暂停续传与下载记录。",
+      "author": "radiocheng",
+      "path": "",
+      "repo": "https://github.com/radiocheng/music-download-helper",
+      "homepage": "https://github.com/radiocheng/music-download-helper",
+      "tags": [
+        "download",
+        "kugou",
+        "music-downloader"
+      ]
+    }
+  ]
+}
