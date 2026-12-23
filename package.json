@@ -1,0 +1,11 @@
+{
+  "name": "musicnext-dl",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "下载歌曲 · EchoMusicNext 版（echomod / qml-js）",
+  "scripts": {
+    "test": "node --test",
+    "pack": "node tools/pack.mjs"
+  }
+}

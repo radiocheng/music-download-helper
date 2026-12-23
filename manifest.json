@@ -1,0 +1,62 @@
+{
+  "format": "echomod",
+  "schemaVersion": 1,
+  "id": "musicnext-dl",
+  "name": "下载歌曲",
+  "version": "1.0.0",
+  "description": "EchoMusicNext 下载歌曲插件，支持固定音质或逐级降档下载，同步下载歌词，简单支持本地音乐播放（拖入下载歌曲插件页）",
+  "author": "radiocheng",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "icon": "icon.svg",
+  "kind": "qml-js",
+  "entry": "entry.mjs",
+  "requires": {
+    "hostVersion": ">=0.1.13",
+    "sdkVersion": ">=1.0.0 <2.0.0",
+    "features": [
+      "lifecycle",
+      "operations",
+      "commands",
+      "storage",
+      "files.dialogs",
+      "files.references",
+      "files.io",
+      "net.downloads",
+      "kugou.api",
+      "ui.pages",
+      "ui.sidebar",
+      "ui.songMenu",
+      "ui.playerbar",
+      "ui.actions",
+      "ui.state",
+      "ui.toast",
+      "playback.context",
+      "playback.queue",
+      "files.media",
+      "playback.audioSource",
+      "playback.queues",
+      "lyrics.resolvers"
+    ]
+  },
+  "capabilities": [
+    "downloads",
+    "localFiles",
+    "kugouApi",
+    "audioSource",
+    "lyrics"
+  ],
+  "contexts": [
+    "main"
+  ],
+  "tags": [
+    "下载",
+    "酷狗",
+    "无损",
+    "FLAC",
+    "音乐"
+  ],
+  "distribution": {
+    "artifact": "dist/musicnext-dl-1.0.0.echomod",
+    "sha256": "ff1141b1e4a596eb60f9900947714bb93155c11651252fbda613e3463e960dfd"
+  }
+}

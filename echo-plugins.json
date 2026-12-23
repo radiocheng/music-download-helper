@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "plugins": [
+    {
+      "id": "musicnext-dl",
+      "path": ""
+    }
+  ]
+}

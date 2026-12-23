@@ -1,0 +1,4 @@
+dist/stage/
+tests/.entry.testable.mjs
+node_modules/
+.tmp_*
